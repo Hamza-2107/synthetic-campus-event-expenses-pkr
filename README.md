@@ -145,6 +145,47 @@ Potential research questions include:
 
 Missing amounts should be treated as unknown. Approved expenses do not necessarily represent completed payments.
 
+## 📈 Analysis & Visualizations
+
+[![View Notebook](https://img.shields.io/badge/View_EDA_Notebook-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](./Campus-Event-Expenses-EDA.ipynb)
+
+### 1. Expense Summary
+
+![Expense Summary](./expense-summary.png)
+
+- 244 approved expense requests
+- 47 pending expense requests
+- 9 rejected expense requests
+- Equipment Rental has the highest known approved
+  amount at PKR 150,000.
+
+### 2. Event Budget Comparison
+
+![Budget Comparison](./event-budgets.png)
+
+A comparison of planned event budgets against
+known approved expense amounts across all 18 events.
+
+### 3. Missing Receipts Analysis
+
+![Missing Receipts](./missing-receipts.png)
+
+Percentage of expense requests without recorded
+receipts across different event types.
+
+## 💡 Key Findings
+
+| Metric | Result |
+|---|---|
+| Unique Transactions | 300 |
+| Approved Requests | 244 |
+| Approval Rate | 81.33% |
+| Pending Requests | 47 |
+| Rejected Requests | 9 |
+| Highest Approved Expense Category | Equipment Rental |
+| Equipment Rental Amount | PKR 150,000 |
+
+All findings are based on synthetic data.
 ## 🛠️ Tools & Technologies
 
 - Python
