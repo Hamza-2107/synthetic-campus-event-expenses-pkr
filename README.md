@@ -1,60 +1,200 @@
-# Synthetic Campus Event Expenses & Budgets
+# 🎓 Synthetic Campus Event Expenses & Budgets (PKR)
 
-A beginner-friendly, fully fictional dataset for practicing data cleaning, exploratory data analysis, joins, spending summaries, and visualization in Python/Pandas.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Dataset](https://img.shields.io/badge/Dataset-Synthetic-success?style=for-the-badge)
+![Currency](https://img.shields.io/badge/Currency-PKR-006600?style=for-the-badge)
 
-## Provenance
-Generated for educational practice with an AI-assisted Python script and random seed 2026. **No actual university, society, student, company, vendor or payment records are included.** Values and relationships are simulated and should not be interpreted as real financial activity or used for real-world predictions. Apply the **Synthetic** tag if publishing on Kaggle.
+[![Kaggle](https://img.shields.io/badge/Download_Dataset-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/muhammadhamza2127/synthetic-campus-event-expenses-and-budgets-pkr)
 
-## Files
+## 📖 Overview
 
-- `campus_events.csv`: 18 simulated events.
-- `campus_expenses_raw.csv`: 312 expense records, representing 300 unique fictional transactions plus 12 intentional exact duplicate rows.
-- `generate_dataset.py`: Reproducible data generation and basic validation.
-- `README.md`: Data dictionary and analysis questions.
+A synthetic dataset simulating university campus event budgets and expenses in Pakistani Rupees (PKR).
 
-## Data dictionary
+This project provides a practical environment for learning data cleaning, exploratory data analysis (EDA), financial analysis, and data visualization using Python and Pandas.
 
-### campus_events.csv
-| Column | Meaning |
+All records are fictional and generated for educational purposes.
+
+## 📊 Dataset Summary
+
+| Feature | Details |
 |---|---|
-| event_id | Unique fictional event ID |
-| event_type | Event category, e.g. seminar or workshop |
-| event_date | Scheduled event date (YYYY-MM-DD) |
-| planned_budget_pkr | Fictional allocated event budget in Pakistani rupees |
-| expected_attendees | Simulated expected attendance, not actual turnout |
+| Total Events | 18 |
+| Total Expense Records | 312 |
+| Unique Transactions | 300 |
+| Duplicate Records | 12 |
+| Missing Expense Amounts | 8 |
+| Missing Vendor Codes | 10 |
+| Currency | PKR |
+| File Format | CSV |
+| Dataset Type | Synthetic |
+| Random Seed | 2026 |
 
-### campus_expenses_raw.csv
-| Column | Meaning |
+## 📂 Repository Structure
+
+```text
+synthetic-campus-event-expenses-pkr/
+│
+├── campus_events.csv
+├── campus_expenses_raw.csv
+├── generate_dataset.py
+└── README.md
+```
+
+## 📋 Data Dictionary
+
+### 1. campus_events.csv
+
+Contains information about 18 simulated university events.
+
+| Column | Description |
 |---|---|
-| transaction_id | Fictional transaction ID; repeated for duplicates |
-| event_id | Join key to campus_events.csv |
-| expense_date | Fictional date on which the expense request was recorded |
-| expense_category | Spending category; some entries intentionally contain inconsistent formatting |
-| amount_pkr | Requested expense amount in Pakistani rupees; some entries blank |
-| payment_method | Cash, bank transfer, or mobile wallet |
-| approval_status | Approved, pending, or rejected; approval does not establish payment |
-| receipt_available | Whether a receipt is recorded in this fictional example |
-| vendor_code | Anonymous fictional supplier identifier; some entries blank |
+| event_id | Unique event identifier |
+| event_type | Category of the event |
+| event_date | Scheduled event date |
+| planned_budget_pkr | Allocated event budget in PKR |
+| expected_attendees | Expected number of attendees |
 
-## Intentional quality issues
-- 12 exact duplicates.
-- 8 missing amounts.
-- 10 missing vendor codes.
-- Some lowercased categories and extra whitespace.
+### 2. campus_expenses_raw.csv
 
-## Beginner questions
-1. How many records and unique transactions are there?
-2. What missing values and exact duplicates exist?
-3. Which categories have the highest total approved expense amounts?
-4. Which events' known approved amounts exceed their planned budgets? Identify unknown amounts as a limitation.
-5. Which event types have the most missing receipts?
-6. How do expense amounts and categories vary across events?
+Contains expense requests associated with campus events.
 
-Clean duplicate rows and standardize category text before computing totals. Missing amounts are unknown, not necessarily zero. Do not mix pending or rejected expense requests into an approved-expense total.
+| Column | Description |
+|---|---|
+| transaction_id | Transaction identifier |
+| event_id | Reference to the associated event |
+| expense_date | Expense request date |
+| expense_category | Category of expenditure |
+| amount_pkr | Requested expense amount in PKR |
+| payment_method | Method of payment |
+| approval_status | Approved, pending or rejected |
+| receipt_available | Receipt availability |
+| vendor_code | Fictional vendor identifier |
 
-## Suggested Kaggle metadata
-Title: Synthetic Campus Event Expenses and Budgets (PKR)
-Tags: Synthetic, Education, Data Cleaning, Exploratory Data Analysis, Finance
-Description: A reproducible, synthetic campus event finance dataset with 18 fictional events and 312 expense records. Includes deliberate duplicates, missing values and inconsistent category labels for beginner data cleaning, exploratory analysis and budget comparisons in Python and Pandas. No real people or institutions are represented.
+## 🧹 Data Cleaning Challenges
 
-The files are generated from fictional values; choose a dataset license in line with Kaggle's terms and your sharing preference. For open educational reuse, CC0 is one option if you choose to dedicate the original generated data under it.
+The dataset intentionally includes common data quality issues to provide practical learning opportunities.
+
+- Duplicate transaction records
+- Missing expense amounts
+- Missing vendor identifiers
+- Inconsistent capitalization
+- Extra whitespace in categorical values
+
+## 🚀 Getting Started
+
+### Install Dependencies
+
+```bash
+pip install pandas matplotlib seaborn
+```
+
+### Load the Dataset
+
+```python
+import pandas as pd
+
+events = pd.read_csv("campus_events.csv")
+expenses = pd.read_csv("campus_expenses_raw.csv")
+
+print(events.head())
+print(expenses.head())
+```
+
+### Explore Data Quality
+
+```python
+print(expenses.info())
+
+print(expenses.isnull().sum())
+
+print("Duplicate records:", expenses.duplicated().sum())
+```
+
+### Clean and Merge Data
+
+```python
+expenses = expenses.drop_duplicates().copy()
+
+expenses["expense_category"] = (
+    expenses["expense_category"]
+    .str.strip()
+    .str.title()
+)
+
+df = expenses.merge(
+    events,
+    on="event_id",
+    how="left",
+    validate="many_to_one"
+)
+
+print(df.head())
+```
+
+## 🔍 Exploratory Data Analysis
+
+Potential research questions include:
+
+- Which expense categories have the highest approved costs?
+- Which events exceed their planned budgets based on known approved amounts?
+- Which event types have the most missing receipts?
+- How are expenses distributed across payment methods?
+- What percentage of expense requests are approved?
+- How does expected attendance relate to planned budgets?
+
+Missing amounts should be treated as unknown. Approved expenses do not necessarily represent completed payments.
+
+## 🛠️ Tools & Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+- Kaggle
+
+## 💡 Potential Applications
+
+- Data Cleaning Practice
+- Exploratory Data Analysis
+- Budget Monitoring
+- Financial Data Visualization
+- Feature Engineering
+- Educational Machine Learning Experiments
+- Dashboard Development
+
+## 🔄 Reproducibility
+
+The dataset was generated using an AI-assisted Python script with a fixed random seed of 2026.
+
+The generation script is included in this repository.
+
+```bash
+python generate_dataset.py
+```
+
+## 📥 Download Dataset
+
+The dataset is publicly available on Kaggle.
+
+[Download from Kaggle](https://www.kaggle.com/datasets/muhammadhamza2127/synthetic-campus-event-expenses-and-budgets-pkr)
+
+## ⚠️ Disclaimer
+
+This dataset is entirely synthetic and created for educational purposes.
+
+It contains no actual university, student, organization, vendor or financial transaction records. It should not be used for real-world financial decisions.
+
+## 👨‍💻 Author
+
+**Muhammad Hamza**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Hamza--2107-181717?style=for-the-badge&logo=github)](https://github.com/Hamza-2107)
+
+[![Kaggle](https://img.shields.io/badge/Kaggle-Muhammad_Hamza-20BEFF?style=for-the-badge&logo=kaggle)](https://www.kaggle.com/muhammadhamza2127)
+
+---
+
+⭐ If you find this dataset useful, consider starring this repository.
