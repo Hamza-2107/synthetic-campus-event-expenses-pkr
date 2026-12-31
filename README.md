@@ -35,10 +35,14 @@ All records are fictional and generated for educational purposes.
 ```text
 synthetic-campus-event-expenses-pkr/
 │
+├── README.md
 ├── campus_events.csv
 ├── campus_expenses_raw.csv
 ├── generate_dataset.py
-└── README.md
+├── Campus-Event-Expenses-EDA.ipynb
+├── expense-summary.png
+├── event-budgets.png
+└── missing-receipts.png
 ```
 
 ## 📋 Data Dictionary
