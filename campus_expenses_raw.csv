@@ -1,0 +1,313 @@
+transaction_id,event_id,expense_date,expense_category,amount_pkr,payment_method,approval_status,receipt_available,vendor_code
+TXN-0147,EVT-003,2026-02-25,Stationery,1200,Cash,Approved,Yes,V-13
+TXN-0016,EVT-016,2026-10-14,Printing,1800,Cash,Approved,Yes,V-23
+TXN-0278,EVT-008,2026-05-22,Stationery,650,Bank Transfer,Approved,Yes,V-01
+TXN-0068,EVT-014,2026-09-03,Equipment Rental,3650,Bank Transfer,Approved,No,V-18
+TXN-0200,EVT-002,2026-02-02,Printing,900,Mobile Wallet,Approved,No,V-24
+TXN-0159,EVT-015,2026-09-21,Decoration,1850,Cash,Approved,Yes,V-20
+TXN-0108,EVT-018,2026-11-14,Decoration,850,Cash,Rejected,No,V-23
+TXN-0202,EVT-004,2026-03-12,Printing,800,Mobile Wallet,Approved,Yes,V-15
+TXN-0206,EVT-008,2026-05-21,Refreshments,1900,Mobile Wallet,Pending,No,V-09
+TXN-0085,EVT-013,2026-08-18,Equipment Rental,8450,Bank Transfer,Pending,No,V-01
+TXN-0060,EVT-006,2026-04-19,Printing,500,Mobile Wallet,Approved,No,V-24
+TXN-0106,EVT-016,2026-10-10,Prizes,3450,Bank Transfer,Approved,Yes,V-11
+TXN-0028,EVT-010,2026-06-28,Refreshments,950,Cash,Pending,No,V-21
+TXN-0135,EVT-009,2026-06-12,Refreshments,3150,Cash,Pending,Yes,V-03
+TXN-0112,EVT-004,2026-03-12,Prizes,4150,Cash,Approved,Yes,V-05
+TXN-0172,EVT-010,2026-06-27,Prizes,5800,Cash,Approved,Yes,V-15
+TXN-0092,EVT-002,2026-02-04,Stationery,1050,Bank Transfer,Pending,Yes,V-22
+TXN-0001,EVT-001,2026-01-12,Equipment Rental,2900,Bank Transfer,Approved,Yes,V-21
+TXN-0179,EVT-017,2026-11-01,Travel,1900,Cash,Approved,Yes,V-04
+TXN-0255,EVT-003,2026-02-24,Stationery,950,Bank Transfer,Approved,Yes,V-21
+TXN-0100,EVT-010,2026-06-29,Prizes,4500,Bank Transfer,Pending,Yes,
+TXN-0150,EVT-006,2026-04-17,Decoration,3050,Cash,Pending,Yes,V-03
+TXN-0147,EVT-003,2026-02-25,Stationery,1200,Cash,Approved,Yes,V-13
+TXN-0073,EVT-001,2026-01-13,Travel,3500,Cash,Approved,Yes,V-04
+TXN-0118,EVT-010,2026-06-23,Prizes,3850,Bank Transfer,Approved,No,V-23
+TXN-0110,EVT-002,2026-01-30,Printing,850,Mobile Wallet,Approved,Yes,V-08
+TXN-0017,EVT-017,2026-10-29,Travel,1000,Bank Transfer,Pending,Yes,V-19
+TXN-0142,EVT-016,2026-10-15,Printing,1050,Mobile Wallet,Approved,Yes,V-13
+TXN-0139,EVT-013,2026-08-19,Printing,2200,Cash,Approved,Yes,V-20
+TXN-0222,EVT-006,2026-04-12,Printing,750,Cash,Pending,Yes,V-16
+TXN-0137,EVT-011,2026-07-13,Prizes,5700,Cash,Pending,Yes,V-04
+TXN-0285,EVT-015,2026-09-21,Refreshments,2150,Cash,Approved,Yes,
+TXN-0127,EVT-001,2026-01-18,Printing,1600,Bank Transfer,Approved,Yes,V-04
+TXN-0188,EVT-008,2026-05-25,Equipment Rental,7350,Mobile Wallet,Approved,No,V-01
+TXN-0111,EVT-003,2026-02-22,Printing,1500,Bank Transfer,Approved,Yes,V-16
+TXN-0056,EVT-002,2026-02-04,Refreshments,2800,Mobile Wallet,Approved,Yes,V-21
+TXN-0057,EVT-003,2026-02-20,Stationery,1450,Mobile Wallet,Pending,No,V-18
+TXN-0215,EVT-017,2026-10-29,Equipment Rental,7150,Mobile Wallet,Pending,Yes,V-08
+TXN-0247,EVT-013,2026-08-23,Refreshments,1350,Cash,Approved,Yes,V-23
+TXN-0034,EVT-016,2026-10-13,Printing,900,Cash,Approved,No,V-25
+TXN-0094,EVT-004,2026-03-11,Prizes,3250,Cash,Approved,Yes,V-03
+TXN-0219,EVT-003,2026-02-22, decoration ,1500,Mobile Wallet,Approved,No,V-14
+TXN-0083,EVT-011,2026-07-18,Travel,3550,Mobile Wallet,Rejected,Yes,V-16
+TXN-0162,EVT-018,2026-11-19,Printing,100,Bank Transfer,Approved,Yes,V-21
+TXN-0237,EVT-003,2026-02-25,Stationery,1350,Bank Transfer,Approved,Yes,V-19
+TXN-0119,EVT-011,2026-07-11, prizes ,6350,Bank Transfer,Approved,No,V-07
+TXN-0181,EVT-001,2026-01-12,Printing,700,Cash,Approved,Yes,V-21
+TXN-0063,EVT-009,2026-06-12,Decoration,900,Bank Transfer,Approved,Yes,V-10
+TXN-0025,EVT-007,2026-05-06,Printing,600,Cash,Approved,Yes,V-03
+TXN-0201,EVT-003,2026-02-24,Decoration,3900,Mobile Wallet,Approved,Yes,V-15
+TXN-0005,EVT-005,2026-03-31,Equipment Rental,4650,Mobile Wallet,Rejected,Yes,V-22
+TXN-0061,EVT-007,2026-05-04,Refreshments,2750,Bank Transfer,Approved,Yes,V-16
+TXN-0064,EVT-010,2026-06-28,Refreshments,4550,Cash,Approved,Yes,V-11
+TXN-0059,EVT-005,2026-04-01,Equipment Rental,6550,Cash,Approved,Yes,V-20
+TXN-0002,EVT-002,2026-02-02,Equipment Rental,2100,Cash,Approved,Yes,V-19
+TXN-0292,EVT-004,2026-03-10,Prizes,2800,Cash,Approved,Yes,V-08
+TXN-0015,EVT-015,2026-09-29,Decoration,,Cash,Approved,Yes,V-16
+TXN-0282,EVT-012,2026-08-01,Stationery,900,Cash,Pending,Yes,V-12
+TXN-0244,EVT-010,2026-06-25,Refreshments,800,Cash,Approved,Yes,V-18
+TXN-0131,EVT-005,2026-03-25,Refreshments,2300,Cash,Approved,No,V-06
+TXN-0264,EVT-012,2026-07-31,Refreshments,850,Bank Transfer,Approved,Yes,V-17
+TXN-0149,EVT-005,2026-03-27,Equipment Rental,4550,Cash,Approved,Yes,V-21
+TXN-0021,EVT-003,2026-02-23,Stationery,1550,Cash,Approved,Yes,V-11
+TXN-0003,EVT-003,2026-02-19,Stationery,450,Bank Transfer,Approved,Yes,V-16
+TXN-0290,EVT-002,2026-02-05,Equipment Rental,4950,Bank Transfer,Approved,Yes,V-10
+TXN-0300,EVT-012,2026-07-29,Stationery,2150,Bank Transfer,Approved,Yes,V-08
+TXN-0140,EVT-014,2026-09-08, equipment rental ,,Bank Transfer,Approved,Yes,V-13
+TXN-0169,EVT-007,2026-05-07,Equipment Rental,7600,Bank Transfer,Approved,Yes,V-02
+TXN-0204,EVT-006,2026-04-19,Stationery,1150,Bank Transfer,Pending,Yes,V-24
+TXN-0093,EVT-003,2026-02-20,Stationery,550,Cash,Approved,Yes,V-02
+TXN-0297,EVT-009,2026-06-11,Printing,1100,Bank Transfer,Approved,Yes,V-03
+TXN-0169,EVT-007,2026-05-07,Equipment Rental,7600,Bank Transfer,Approved,Yes,V-02
+TXN-0096,EVT-006,2026-04-15,Stationery,750,Cash,Rejected,Yes,V-14
+TXN-0184,EVT-004,2026-03-11,Refreshments,1750,Cash,Pending,No,V-05
+TXN-0217,EVT-001,2026-01-20,Refreshments,2300,Bank Transfer,Approved,Yes,V-06
+TXN-0192,EVT-012,2026-08-02,Printing,1800,Bank Transfer,Approved,Yes,V-18
+TXN-0175,EVT-013,2026-08-22,Travel,3300,Bank Transfer,Approved,Yes,V-05
+TXN-0143,EVT-017,2026-11-04,Prizes,5350,Bank Transfer,Approved,Yes,V-17
+TXN-0208,EVT-010,2026-06-23,Refreshments,3250,Bank Transfer,Rejected,Yes,V-18
+TXN-0086,EVT-014,2026-09-08,Printing,850,Cash,Pending,Yes,V-07
+TXN-0155,EVT-011,2026-07-17,Equipment Rental,7000,Cash,Approved,Yes,V-17
+TXN-0050,EVT-014,2026-09-09,Equipment Rental,4200,Bank Transfer,Approved,No,V-12
+TXN-0294,EVT-006,2026-04-14,Refreshments,950,Bank Transfer,Pending,Yes,V-09
+TXN-0213,EVT-015,2026-09-26,Printing,1650,Mobile Wallet,Approved,Yes,V-07
+TXN-0293,EVT-005,2026-03-30,Prizes,5000,Cash,Approved,Yes,V-15
+TXN-0195,EVT-015,2026-09-25,Decoration,1150,Cash,Approved,Yes,V-09
+TXN-0227,EVT-011,2026-07-12,Refreshments,2350,Cash,Approved,Yes,V-09
+TXN-0058,EVT-004,2026-03-15,Printing,1750,Cash,Approved,Yes,V-04
+TXN-0039,EVT-003,2026-02-20, refreshments ,,Cash,Pending,Yes,V-04
+TXN-0280,EVT-010,2026-06-26,Refreshments,2800,Cash,Approved,Yes,V-16
+TXN-0161,EVT-017,2026-10-30,Prizes,2000,Mobile Wallet,Approved,Yes,V-04
+TXN-0089,EVT-017,2026-11-04,Refreshments,1150,Mobile Wallet,Pending,Yes,V-10
+TXN-0047,EVT-011,2026-07-19,Travel,850,Bank Transfer,Approved,Yes,V-08
+TXN-0242,EVT-008,2026-05-26,Stationery,250,Cash,Pending,Yes,V-03
+TXN-0271,EVT-001,2026-01-16,Printing,950,Cash,Pending,Yes,V-09
+TXN-0109,EVT-001,2026-01-13,Printing,1050,Cash,Approved,Yes,V-08
+TXN-0267,EVT-015,2026-09-29, refreshments ,1050,Cash,Approved,Yes,V-16
+TXN-0022,EVT-004,2026-03-12,Decoration,4200,Bank Transfer,Approved,Yes,V-07
+TXN-0279,EVT-009,2026-06-08,Printing,2100,Cash,Approved,Yes,V-06
+TXN-0167,EVT-005,2026-03-28,Equipment Rental,3250,Cash,Approved,No,V-23
+TXN-0069,EVT-015,2026-09-25,Refreshments,2050,Bank Transfer,Approved,Yes,V-18
+TXN-0042,EVT-006,2026-04-14,Refreshments,,Bank Transfer,Approved,Yes,V-08
+TXN-0165,EVT-003,2026-02-20,Decoration,450,Cash,Approved,Yes,V-16
+TXN-0258,EVT-006,2026-04-16,Refreshments,450,Bank Transfer,Approved,Yes,V-19
+TXN-0010,EVT-010,2026-06-23,Decoration,3150,Bank Transfer,Approved,Yes,V-15
+TXN-0224,EVT-008,2026-05-25,Stationery,500,Mobile Wallet,Rejected,No,V-22
+TXN-0097,EVT-007,2026-05-05,Travel,2800,Mobile Wallet,Approved,Yes,V-18
+TXN-0037,EVT-001,2026-01-13,Equipment Rental,4550,Cash,Approved,Yes,V-12
+TXN-0061,EVT-007,2026-05-04,Refreshments,2750,Bank Transfer,Approved,Yes,V-16
+TXN-0103,EVT-013,2026-08-16,Travel,800,Cash,Approved,Yes,V-15
+TXN-0154,EVT-010,2026-06-24,Decoration,800,Cash,Approved,Yes,V-04
+TXN-0160,EVT-016,2026-10-10,Refreshments,3700,Cash,Approved,Yes,V-07
+TXN-0090,EVT-018,2026-11-18,Printing,500,Mobile Wallet,Approved,Yes,V-06
+TXN-0038,EVT-002,2026-02-03,Equipment Rental,6750,Mobile Wallet,Approved,Yes,
+TXN-0270,EVT-018,2026-11-20,Refreshments,2300,Mobile Wallet,Approved,Yes,V-13
+TXN-0013,EVT-013,2026-08-24,Printing,1500,Cash,Approved,Yes,V-03
+TXN-0121,EVT-013,2026-08-17,Equipment Rental,2350,Mobile Wallet,Approved,Yes,V-18
+TXN-0027,EVT-009,2026-06-06,Stationery,1000,Cash,Approved,Yes,V-17
+TXN-0260,EVT-008,2026-05-24,Printing,2000,Cash,Pending,Yes,V-01
+TXN-0168,EVT-006,2026-04-17,Refreshments,350,Cash,Approved,Yes,V-23
+TXN-0291,EVT-003,2026-02-23,Refreshments,4350,Mobile Wallet,Pending,Yes,
+TXN-0102,EVT-012,2026-08-05,Stationery,500,Bank Transfer,Approved,No,V-15
+TXN-0113,EVT-005,2026-03-25,Travel,2000,Cash,Approved,Yes,V-19
+TXN-0288,EVT-018,2026-11-22,Stationery,300,Cash,Approved,Yes,V-11
+TXN-0074,EVT-002,2026-02-07,Equipment Rental,5950,Bank Transfer,Approved,Yes,V-20
+TXN-0223,EVT-007,2026-05-01,Refreshments,1150,Bank Transfer,Approved,Yes,V-12
+TXN-0026,EVT-008,2026-05-24,Printing,1050,Cash,Approved,Yes,V-25
+TXN-0203,EVT-005,2026-03-29,Equipment Rental,5300,Bank Transfer,Approved,Yes,V-25
+TXN-0077,EVT-005,2026-03-27,Travel,1000,Bank Transfer,Approved,Yes,V-04
+TXN-0278,EVT-008,2026-05-22,Stationery,650,Bank Transfer,Approved,Yes,V-01
+TXN-0218,EVT-002,2026-01-31,Printing,700,Mobile Wallet,Pending,Yes,V-11
+TXN-0080,EVT-008,2026-05-19,Equipment Rental,2250,Cash,Approved,Yes,V-25
+TXN-0041,EVT-005,2026-03-31,Equipment Rental,3200,Bank Transfer,Approved,Yes,V-12
+TXN-0238,EVT-004,2026-03-13,Decoration,1050,Cash,Approved,Yes,V-02
+TXN-0145,EVT-001,2026-01-15,Equipment Rental,8250,Mobile Wallet,Approved,Yes,V-08
+TXN-0182,EVT-002,2026-02-04,Printing,1250,Cash,Approved,Yes,V-03
+TXN-0107,EVT-017,2026-11-03,Refreshments,500,Cash,Approved,Yes,V-01
+TXN-0210,EVT-012,2026-07-29,Refreshments,2900,Bank Transfer,Approved,Yes,V-02
+TXN-0245,EVT-011,2026-07-19,Prizes,4450,Bank Transfer,Approved,Yes,V-13
+TXN-0298,EVT-010,2026-06-27,Decoration,1750,Cash,Approved,Yes,V-12
+TXN-0289,EVT-001,2026-01-16,Equipment Rental,5150,Cash,Approved,No,V-16
+TXN-0065,EVT-011,2026-07-14,Prizes,3550,Cash,Approved,Yes,V-23
+TXN-0153,EVT-009,2026-06-07,Refreshments,3850,Bank Transfer,Approved,Yes,V-15
+TXN-0276,EVT-006,2026-04-17, decoration ,1700,Cash,Approved,Yes,V-13
+TXN-0045,EVT-009,2026-06-11,Decoration,2400,Mobile Wallet,Approved,Yes,V-18
+TXN-0156,EVT-012,2026-08-05,Printing,1450,Cash,Approved,Yes,V-20
+TXN-0030,EVT-012,2026-08-01,Refreshments,1350,Bank Transfer,Approved,Yes,V-04
+TXN-0123,EVT-015,2026-09-21,Decoration,1850,Cash,Approved,Yes,V-14
+TXN-0125,EVT-017,2026-10-30,Refreshments,3550,Cash,Rejected,Yes,V-15
+TXN-0141,EVT-015,2026-09-22,Decoration,,Cash,Approved,Yes,V-20
+TXN-0035,EVT-017,2026-11-04, travel ,3150,Cash,Approved,Yes,V-04
+TXN-0296,EVT-008,2026-05-21,Stationery,1300,Cash,Pending,No,V-24
+TXN-0070,EVT-016,2026-10-11,Refreshments,4650,Cash,Approved,No,V-22
+TXN-0043,EVT-007,2026-05-06,Travel,1900,Cash,Approved,Yes,V-18
+TXN-0024,EVT-006,2026-04-20, printing ,1600,Cash,Approved,Yes,V-17
+TXN-0193,EVT-013,2026-08-24,Refreshments,4400,Cash,Pending,Yes,V-20
+TXN-0186,EVT-006,2026-04-16,Refreshments,1100,Mobile Wallet,Pending,Yes,V-11
+TXN-0051,EVT-015,2026-09-27,Stationery,200,Cash,Approved,Yes,V-05
+TXN-0283,EVT-013,2026-08-24,Equipment Rental,7050,Mobile Wallet,Approved,No,V-21
+TXN-0170,EVT-008,2026-05-25,Equipment Rental,3400,Mobile Wallet,Approved,Yes,V-03
+TXN-0020,EVT-002,2026-01-30,Stationery,150,Cash,Approved,Yes,V-04
+TXN-0164,EVT-002,2026-02-01,Stationery,1250,Bank Transfer,Approved,Yes,V-13
+TXN-0079,EVT-007,2026-05-03,Travel,2650,Cash,Approved,Yes,V-11
+TXN-0183,EVT-003,2026-02-21,Printing,2050,Bank Transfer,Approved,Yes,V-18
+TXN-0166,EVT-004,2026-03-09,Prizes,3300,Cash,Approved,Yes,V-10
+TXN-0104,EVT-014,2026-09-03,Printing,1200,Mobile Wallet,Approved,Yes,V-04
+TXN-0187,EVT-007,2026-05-06,Equipment Rental,5600,Mobile Wallet,Approved,Yes,V-03
+TXN-0240,EVT-006,2026-04-15,Stationery,2000,Cash,Approved,Yes,V-25
+TXN-0132,EVT-006,2026-04-19,Stationery,1950,Cash,Approved,No,V-20
+TXN-0234,EVT-018,2026-11-18,Stationery,100,Cash,Approved,No,V-02
+TXN-0128,EVT-002,2026-02-01,Refreshments,350,Cash,Approved,Yes,V-22
+TXN-0054,EVT-018,2026-11-21,Printing,1700,Cash,Approved,Yes,V-09
+TXN-0193,EVT-013,2026-08-24,Refreshments,4400,Cash,Pending,Yes,V-20
+TXN-0216,EVT-018,2026-11-21,Refreshments,850,Cash,Approved,Yes,V-02
+TXN-0176,EVT-014,2026-09-07,Printing,700,Mobile Wallet,Approved,Yes,V-07
+TXN-0295,EVT-007,2026-05-04,Travel,2400,Mobile Wallet,Approved,Yes,V-09
+TXN-0082,EVT-010,2026-06-25,Prizes,6200,Mobile Wallet,Approved,Yes,V-17
+TXN-0190,EVT-010,2026-06-23,Decoration,2500,Bank Transfer,Approved,Yes,V-22
+TXN-0071,EVT-017,2026-10-30,Refreshments,3050,Bank Transfer,Approved,Yes,V-06
+TXN-0032,EVT-014,2026-09-09,Stationery,1450,Cash,Approved,Yes,V-06
+TXN-0212,EVT-014,2026-09-10,Stationery,1950,Cash,Approved,Yes,V-20
+TXN-0233,EVT-017,2026-10-29,Travel,750,Cash,Rejected,Yes,V-17
+TXN-0124,EVT-016,2026-10-16,Decoration,3950,Cash,Approved,Yes,V-06
+TXN-0198,EVT-018,2026-11-16,Stationery,1000,Mobile Wallet,Approved,Yes,
+TXN-0115,EVT-007,2026-05-06,Refreshments,3850,Cash,Approved,Yes,V-14
+TXN-0221,EVT-005,2026-03-28, prizes ,1100,Bank Transfer,Approved,Yes,V-23
+TXN-0256,EVT-004,2026-03-11,Decoration,2350,Bank Transfer,Approved,Yes,V-09
+TXN-0231,EVT-015,2026-09-27,Decoration,1350,Cash,Approved,Yes,
+TXN-0286,EVT-016,2026-10-12,Prizes,6100,Cash,Approved,Yes,V-18
+TXN-0055,EVT-001,2026-01-17,Equipment Rental,2300,Cash,Approved,Yes,V-12
+TXN-0157,EVT-013,2026-08-18,Equipment Rental,5100,Bank Transfer,Approved,Yes,V-25
+TXN-0046,EVT-010,2026-06-23,Prizes,5150,Mobile Wallet,Approved,Yes,V-24
+TXN-0148,EVT-004,2026-03-09,Decoration,1400,Bank Transfer,Approved,Yes,V-04
+TXN-0261,EVT-009,2026-06-09,Stationery,1000,Cash,Pending,Yes,V-02
+TXN-0099,EVT-009,2026-06-11,Printing,450,Cash,Approved,No,V-14
+TXN-0029,EVT-011,2026-07-11,Travel,3100,Bank Transfer,Pending,Yes,V-01
+TXN-0008,EVT-008,2026-05-20,Printing,1350,Cash,Pending,Yes,V-05
+TXN-0217,EVT-001,2026-01-20,Refreshments,2300,Bank Transfer,Approved,Yes,V-06
+TXN-0151,EVT-007,2026-05-01,Equipment Rental,3700,Bank Transfer,Approved,Yes,V-07
+TXN-0209,EVT-011,2026-07-15,Refreshments,2050,Cash,Approved,No,V-20
+TXN-0091,EVT-001,2026-01-18,Printing,250,Bank Transfer,Approved,Yes,V-18
+TXN-0246,EVT-012,2026-08-03,Decoration,650,Mobile Wallet,Pending,Yes,V-12
+TXN-0178,EVT-016,2026-10-16,Refreshments,2850,Mobile Wallet,Approved,Yes,V-03
+TXN-0102,EVT-012,2026-08-05,Stationery,500,Bank Transfer,Approved,No,V-15
+TXN-0227,EVT-011,2026-07-12,Refreshments,2350,Cash,Approved,Yes,V-09
+TXN-0275,EVT-005,2026-03-28,Prizes,1850,Mobile Wallet,Approved,No,V-19
+TXN-0120,EVT-012,2026-08-02,Stationery,250,Cash,Approved,Yes,V-01
+TXN-0241,EVT-007,2026-05-03,Travel,2500,Cash,Approved,No,V-12
+TXN-0122,EVT-014,2026-09-03,Refreshments,3850,Bank Transfer,Approved,Yes,V-18
+TXN-0232,EVT-016,2026-10-17,Printing,1550,Bank Transfer,Approved,Yes,V-23
+TXN-0136,EVT-010,2026-06-24,Decoration,2150,Bank Transfer,Approved,Yes,V-09
+TXN-0287,EVT-017,2026-10-27,Refreshments,3300,Bank Transfer,Approved,Yes,V-21
+TXN-0009,EVT-009,2026-06-06,Stationery,1750,Cash,Approved,Yes,V-15
+TXN-0299,EVT-011,2026-07-14,Prizes,6050,Cash,Approved,Yes,V-14
+TXN-0243,EVT-009,2026-06-12,Stationery,300,Cash,Pending,Yes,V-08
+TXN-0084,EVT-012,2026-08-01,Refreshments,4550,Cash,Approved,Yes,V-06
+TXN-0197,EVT-017,2026-11-02,Refreshments,2850,Mobile Wallet,Approved,Yes,V-10
+TXN-0053,EVT-017,2026-10-29,Equipment Rental,6800,Bank Transfer,Rejected,Yes,V-22
+TXN-0014,EVT-014,2026-09-10,Refreshments,1900,Bank Transfer,Approved,No,V-22
+TXN-0158,EVT-014,2026-09-10, stationery ,1400,Bank Transfer,Approved,Yes,V-20
+TXN-0250,EVT-016,2026-10-14,Decoration,800,Cash,Approved,Yes,V-24
+TXN-0214,EVT-016,2026-10-09,Prizes,2950,Mobile Wallet,Approved,Yes,V-23
+TXN-0044,EVT-008,2026-05-24,Printing,900,Cash,Approved,Yes,V-14
+TXN-0114,EVT-006,2026-04-12,Decoration,,Cash,Approved,Yes,V-07
+TXN-0023,EVT-005,2026-03-25,Refreshments,600,Mobile Wallet,Approved,Yes,V-21
+TXN-0146,EVT-002,2026-01-30,Stationery,1400,Cash,Approved,No,V-08
+TXN-0019,EVT-001,2026-01-14,Refreshments,1000,Mobile Wallet,Approved,Yes,V-12
+TXN-0004,EVT-004,2026-03-11,Decoration,3750,Mobile Wallet,Approved,No,V-17
+TXN-0036,EVT-018,2026-11-15,Refreshments,2350,Bank Transfer,Approved,Yes,V-13
+TXN-0236,EVT-002,2026-02-04,Equipment Rental,7350,Mobile Wallet,Approved,No,
+TXN-0259,EVT-007,2026-05-03,Travel,800,Cash,Approved,Yes,V-17
+TXN-0011,EVT-011,2026-07-11,Equipment Rental,7400,Cash,Pending,Yes,V-14
+TXN-0072,EVT-018,2026-11-14,Decoration,2100,Bank Transfer,Approved,Yes,V-20
+TXN-0269,EVT-017,2026-11-03,Prizes,1100,Bank Transfer,Approved,No,V-05
+TXN-0105,EVT-015,2026-09-29,Decoration,2250,Cash,Approved,Yes,V-15
+TXN-0052,EVT-016,2026-10-09,Prizes,1100,Cash,Pending,Yes,V-19
+TXN-0230,EVT-014,2026-09-03,Refreshments,400,Bank Transfer,Approved,Yes,V-24
+TXN-0134,EVT-008,2026-05-19,Equipment Rental,2050,Bank Transfer,Pending,Yes,V-21
+TXN-0248,EVT-014,2026-09-07,Stationery,350,Bank Transfer,Approved,Yes,V-04
+TXN-0116,EVT-008,2026-05-23,Printing,100,Cash,Approved,Yes,V-17
+TXN-0126,EVT-018,2026-11-17,Decoration,500,Cash,Approved,No,V-19
+TXN-0268,EVT-016,2026-10-17,Decoration,500,Cash,Approved,Yes,V-01
+TXN-0117,EVT-009,2026-06-12,Decoration,2750,Cash,Pending,Yes,V-23
+TXN-0133,EVT-007,2026-05-07,Travel,1200,Cash,Approved,Yes,V-14
+TXN-0226,EVT-010,2026-06-26,Decoration,1850,Cash,Approved,Yes,V-17
+TXN-0078,EVT-006,2026-04-14,Decoration,2100,Cash,Approved,Yes,V-08
+TXN-0123,EVT-015,2026-09-21,Decoration,1850,Cash,Approved,Yes,V-14
+TXN-0067,EVT-013,2026-08-20,Printing,1450,Cash,Approved,Yes,V-15
+TXN-0048,EVT-012,2026-08-01,Printing,1350,Mobile Wallet,Approved,Yes,V-11
+TXN-0032,EVT-014,2026-09-09,Stationery,1450,Cash,Approved,Yes,V-06
+TXN-0101,EVT-011,2026-07-19,Travel,3000,Cash,Approved,Yes,V-12
+TXN-0018,EVT-018,2026-11-16,Refreshments,3550,Cash,Approved,Yes,V-13
+TXN-0049,EVT-013,2026-08-19,Printing,1250,Cash,Approved,Yes,V-22
+TXN-0087,EVT-015,2026-09-27,Decoration,3500,Bank Transfer,Pending,Yes,V-21
+TXN-0129,EVT-003,2026-02-20,Decoration,3650,Cash,Approved,Yes,V-09
+TXN-0277,EVT-007,2026-05-06,Travel,1500,Cash,Approved,Yes,V-25
+TXN-0031,EVT-013,2026-08-20,Equipment Rental,4500,Bank Transfer,Approved,Yes,V-09
+TXN-0272,EVT-002,2026-02-03,Printing,1300,Cash,Approved,Yes,V-23
+TXN-0266,EVT-014,2026-09-06,Printing,1400,Cash,Pending,Yes,
+TXN-0098,EVT-008,2026-05-23,Printing,350,Bank Transfer,Approved,Yes,V-23
+TXN-0150,EVT-006,2026-04-17,Decoration,3050,Cash,Pending,Yes,V-03
+TXN-0185,EVT-005,2026-03-27,Travel,3400,Mobile Wallet,Pending,Yes,V-07
+TXN-0191,EVT-011,2026-07-12,Prizes,5350,Bank Transfer,Approved,Yes,V-12
+TXN-0006,EVT-006,2026-04-13, decoration ,3100,Cash,Pending,Yes,V-04
+TXN-0220,EVT-004,2026-03-07,Decoration,650,Bank Transfer,Approved,Yes,V-15
+TXN-0211,EVT-013,2026-08-19,Refreshments,600,Bank Transfer,Approved,Yes,V-25
+TXN-0174,EVT-012,2026-07-31,Printing,2000,Bank Transfer,Approved,No,V-14
+TXN-0252,EVT-018,2026-11-15,Stationery,,Bank Transfer,Pending,Yes,V-16
+TXN-0163,EVT-001,2026-01-15,Refreshments,4550,Cash,Approved,Yes,V-13
+TXN-0177,EVT-015,2026-09-25,Decoration,1400,Cash,Approved,Yes,V-03
+TXN-0235,EVT-001,2026-01-17,Refreshments,1800,Bank Transfer,Approved,Yes,V-13
+TXN-0251,EVT-017,2026-11-02,Refreshments,1500,Mobile Wallet,Approved,Yes,V-22
+TXN-0062,EVT-008,2026-05-18,Stationery,1850,Cash,Approved,Yes,V-19
+TXN-0207,EVT-009,2026-06-09,Decoration,450,Mobile Wallet,Approved,Yes,
+TXN-0130,EVT-004,2026-03-09, printing ,450,Mobile Wallet,Pending,Yes,V-19
+TXN-0262,EVT-010,2026-06-29,Printing,1550,Cash,Approved,Yes,V-05
+TXN-0253,EVT-001,2026-01-16,Travel,750,Bank Transfer,Approved,No,V-10
+TXN-0263,EVT-011,2026-07-19,Prizes,3450,Cash,Approved,Yes,V-13
+TXN-0265,EVT-013,2026-08-21,Printing,200,Bank Transfer,Approved,Yes,V-19
+TXN-0194,EVT-014,2026-09-09,Stationery,1600,Mobile Wallet,Approved,Yes,V-21
+TXN-0249,EVT-015,2026-09-28,Printing,1000,Bank Transfer,Pending,Yes,V-07
+TXN-0033,EVT-015,2026-09-24,Refreshments,3550,Cash,Pending,Yes,V-11
+TXN-0274,EVT-004,2026-03-11,Printing,1000,Cash,Approved,No,V-13
+TXN-0228,EVT-012,2026-08-04,Decoration,3300,Cash,Approved,No,
+TXN-0239,EVT-005,2026-04-02,Prizes,,Cash,Approved,Yes,V-25
+TXN-0189,EVT-009,2026-06-10,Refreshments,2350,Cash,Pending,Yes,V-16
+TXN-0081,EVT-009,2026-06-08,Stationery,700,Cash,Pending,Yes,V-07
+TXN-0012,EVT-012,2026-08-02,Stationery,300,Mobile Wallet,Approved,Yes,V-14
+TXN-0284,EVT-014,2026-09-11,Equipment Rental,6000,Cash,Approved,Yes,V-11
+TXN-0171,EVT-009,2026-06-07,Refreshments,800,Cash,Approved,Yes,V-24
+TXN-0066,EVT-012,2026-07-31,Refreshments,2550,Mobile Wallet,Approved,Yes,V-15
+TXN-0173,EVT-011,2026-07-13,Refreshments,650,Cash,Approved,No,V-18
+TXN-0281,EVT-011,2026-07-15,Prizes,2350,Cash,Approved,Yes,V-23
+TXN-0138,EVT-012,2026-08-03,Decoration,1700,Mobile Wallet,Approved,No,V-13
+TXN-0257,EVT-005,2026-03-30,Prizes,1550,Bank Transfer,Approved,Yes,V-12
+TXN-0095,EVT-005,2026-03-27,Prizes,5200,Cash,Pending,Yes,V-22
+TXN-0007,EVT-007,2026-04-30,Travel,3500,Cash,Approved,No,V-18
+TXN-0076,EVT-004,2026-03-12,Printing,1150,Mobile Wallet,Approved,Yes,V-23
+TXN-0088,EVT-016,2026-10-09,Decoration,3800,Cash,Approved,Yes,V-05
+TXN-0040,EVT-004,2026-03-10,Refreshments,3000,Bank Transfer,Approved,No,V-07
+TXN-0152,EVT-008,2026-05-24,Printing,1150,Cash,Approved,Yes,V-15
+TXN-0205,EVT-007,2026-05-07,Equipment Rental,7150,Cash,Approved,Yes,V-02
+TXN-0199,EVT-001,2026-01-17,Travel,2850,Bank Transfer,Approved,Yes,V-23
+TXN-0144,EVT-018,2026-11-18,Refreshments,3900,Mobile Wallet,Approved,Yes,V-18
+TXN-0075,EVT-003,2026-02-17,Decoration,900,Bank Transfer,Approved,Yes,V-04
+TXN-0254,EVT-002,2026-02-02,Printing,1750,Cash,Approved,Yes,V-15
+TXN-0058,EVT-004,2026-03-15,Printing,1750,Cash,Approved,Yes,V-04
+TXN-0273,EVT-003,2026-02-18,Stationery,1500,Bank Transfer,Approved,Yes,V-12
+TXN-0225,EVT-009,2026-06-08,Stationery,1600,Cash,Approved,Yes,V-14
+TXN-0196,EVT-016,2026-10-17,Printing,1550,Cash,Approved,Yes,V-12
+TXN-0180,EVT-018,2026-11-15,Decoration,1800,Bank Transfer,Approved,Yes,V-06
+TXN-0229,EVT-013,2026-08-16,Travel,1450,Mobile Wallet,Approved,No,V-20
