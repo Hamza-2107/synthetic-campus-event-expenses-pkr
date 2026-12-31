@@ -4,7 +4,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Dataset](https://img.shields.io/badge/Dataset-Synthetic-success?style=for-the-badge)
 ![Currency](https://img.shields.io/badge/Currency-PKR-006600?style=for-the-badge)
-
+[![Dataset License: CC0](https://img.shields.io/badge/Dataset_License-CC0_1.0-brightgreen?style=for-the-badge)](./LICENSE-DATA.md)
 [![Kaggle](https://img.shields.io/badge/Download_Dataset-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/muhammadhamza2127/synthetic-campus-event-expenses-and-budgets-pkr)
 
 ## 📖 Overview
